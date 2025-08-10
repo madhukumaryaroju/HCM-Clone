@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tools Page</title>
+<style>
+    body {
+        margin: 0; 
+        font-family: Arial, sans-serif;
+        background-color: white;
+    }
+
+    /* Header */
+    .header {
+        background-color: #2e2925;
+        color: white;
+        padding: 15px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 30px;
+        font-weight: bold;
+    }
+
+    .header-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .header img {
+        height: 40px;
+        margin-right: 10px;
+    }
+
+    /* Close button */
+    .close-btn {
+        background-color: transparent;
+        border: none;
+        font-size: 26px;
+        color: white;
+        cursor: pointer;
+    }
+
+    .close-btn:hover {
+        color: #ff6666;
+    }
+
+    /* Page container */
+    .page-container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 20px;
+        border: 2px solid #b0c4de; /* Light steel blue border */
+        background-color: #f0f8ff; /* Alice Blue */
+        border-radius: 8px;
+    }
+
+    /* Search section */
+    .search-section {
+        background-color: white;
+        padding: 20px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .search-section h2 {
+        margin-top: 0;
+        font-size: 22px;
+    }
+
+    .search-box {
+        width: 100%;
+        padding: 10px;
+        font-size: 14px;
+        margin-top: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    /* Section title */
+    .section-title {
+        font-size: 20px;
+        margin: 20px 0 10px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    /* Tool list */
+    .tool-item {
+        display: flex;
+        align-items: center;
+        padding: 12px 0;
+        border-top: 1px solid #ddd;
+    }
+
+    .tool-item:first-child {
+        border-top: none;
+    }
+
+    .tool-icon {
+        width: 40px;
+        height: 40px;
+        background-color: #2d6f70;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+    }
+
+    .tool-icon img {
+        width: 20px;
+        height: 20px;
+        filter: brightness(0) invert(1);
+    }
+
+    .tool-link {
+        text-decoration: none;
+        color: #006699;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .tool-link:hover {
+        text-decoration: underline;
+    }
+</style>
+<script>
+    function showDevelopmentMessage() {
+        alert("🚧 Development in progress.\nThis feature will be available soon.");
+    }
+</script>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+    <div class="header-left">
+        <img src="tools/oracle.png" alt="Oracle Logo"> Data Exchange
+    </div>
+    <button class="close-btn" onclick="window.location.href='myteam.html'">&times;</button>
+</div>
+
+<!-- Page Content -->
+<div class="page-container">
+
+    <!-- Search section -->
+    <div class="search-section">
+        <h2>What do you want to do or manage?</h2>
+        <input type="text" class="search-box" placeholder="Search for tasks">
+    </div>
+
+    <!-- Tools Category 1 -->
+    <div class="section-title">HCM Data Loader</div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="me/1.png" alt="Recent"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Recent File Loads</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="myteam/3.png" alt="Manage"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">View Business Objects</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="hr/1.png" alt="Import"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Import and Load Data</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="payroll/6.png" alt="Delete"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Delete Stage Tables</a>
+    </div>
+
+    <!-- Tools Category 2 -->
+    <div class="section-title">HCM Spreadsheets Data Loader</div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="me/2.png" alt="Template"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Recent Spreadsheets Data Loader</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="myteam/13.png" alt="Run"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Spreadsheet Templates</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="myteam/14.png" alt="Delete"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Run Spreadsheets Data Loader</a>
+    </div>
+
+    <!-- Tools Category 3 -->
+    <div class="section-title">HCM EXTRACTS</div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="hr/2.png" alt="Template"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">View Extracts Results</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="me/7.png" alt="Run"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Extract Definitions</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="myteam/3.png" alt="Delete"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Refine Extracts</a>
+    </div>
+    <div class="tool-item">
+        <div class="tool-icon"><img src="me/3.png" alt="Delete"></div>
+        <a onclick="showDevelopmentMessage()" class="tool-link">Submit Extracts</a>
+    </div>
+
+</div>
+
+</body>
+</html>

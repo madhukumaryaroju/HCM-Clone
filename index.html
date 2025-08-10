@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oracle Applications Cloud - Sign In</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+    }
+    .header {
+        background-color: #2f2b26;
+        color: white;
+        padding: 40px;
+        font-size: 48px;
+        font-weight: bold;
+        text-align: left;
+        line-height: 3.4;
+    }
+    .header span {
+        font-weight: normal;
+        display: block;
+        font-size: 24px;
+    }
+    .pattern-bar {
+        height: 20px;
+        background: repeating-linear-gradient(
+            90deg,
+            #d36d42 0px,
+            #d36d42 40px,
+            #3d403f 40px,
+            #3d403f 80px,
+            #e3dbd0 80px,
+            #e3dbd0 120px,
+            #1f1f1f 120px,
+            #1f1f1f 160px
+        );
+    }
+    .login-container {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding-top: 50px;
+    }
+    .login-box {
+        width: 300px;
+    }
+    .login-box label {
+        display: block;
+        margin-bottom: 5px;
+        font-size: 14px;
+        color: #333;
+    }
+    .login-box input,
+    .login-box select {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 2px;
+        font-size: 14px;
+    }
+    .forgot-password {
+        display: block;
+        margin-bottom: 15px;
+        font-size: 13px;
+        color: #0044cc;
+        text-decoration: none;
+    }
+    .forgot-password:hover {
+        text-decoration: underline;
+    }
+    .sign-in-btn {
+        background-color: #2f2b26;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    .sign-in-btn:hover {
+        background-color: #44403a;
+    }
+    .footer {
+        text-align: left;
+        font-size: 12px;
+        color: #666;
+        padding: 20px 80px;
+        border-top: 1px solid #eee;
+    }
+    .oracle-logo {
+        float: right;
+        font-weight: bold;
+        font-size: 20px;
+        letter-spacing: 1px;
+    }
+</style>
+</head>
+<body>
+    <div class="header">
+        <span>Sign In</span>
+        Oracle Applications Cloud
+    </div>
+    <div class="pattern-bar"></div>
+    <div class="login-container">
+        <div class="login-box">
+            <label for="userid">User ID</label>
+            <input type="text" id="userid" placeholder="User ID">
+            
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Password">
+            
+            <a href="#" class="forgot-password">Forgot Password</a>
+            
+            <button class="sign-in-btn" onclick="signIn()">Sign In</button>
+            
+            <label for="language">Select Language</label>
+            <select id="language">
+                <option>English</option>
+                <option>Spanish</option>
+                <option>French</option>
+            </select>
+        </div>
+    </div>
+    <div class="footer">
+        Copyright(C) owned by Madhu Kumar Yaroju.
+        <span class="oracle-logo">ORACLE</span>
+    </div>
+
+<script>
+// Predefined valid credentials
+const validUsers = [
+    { id: "madhu", password: "21092002" }
+];
+
+function signIn() {
+    const userId = document.getElementById("userid").value.trim();
+    const password = document.getElementById("password").value.trim();
+
+    const match = validUsers.find(user => user.id === userId && user.password === password);
+
+    if (match) {
+        window.location.href = "myteam.html"; // Redirect on success
+    } else {
+        alert("Invalid User ID or Password!");
+    }
+}
+</script>
+</body>
+</html>
